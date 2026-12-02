@@ -198,7 +198,7 @@ export const projects: Project[] = [
       { label: { pt: "forjahub.online", en: "forjahub.online" }, href: "https://forjahub.online" },
     ],
     demo: {
-      href: "https://forjahub.online/login",
+      href: "https://app.forjahub.online/login",
       note: {
         pt: "Conta pronta com plataformas de exemplo e cobrança simulada. Os dados voltam ao original toda madrugada.",
         en: "A ready account with sample platforms and simulated billing. The data resets every night.",
