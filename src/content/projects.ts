@@ -482,6 +482,98 @@ export const projects: Project[] = [
     links: [],
   },
   {
+    id: "briosocial",
+    name: "Brio",
+    group: "marketing",
+    logo: { src: "/media/logos/brio.svg", sub: "INSTAGRAM" },
+    layout: "wide",
+    role: {
+      pt: "Divulgação feita com Claude Code",
+      en: "Social content made with Claude Code",
+    },
+    headline: {
+      pt: "O cuidado entre sessões, em oito slides que se mexem",
+      en: "Care between sessions, in eight slides that move",
+    },
+    summary: {
+      pt: "Primeiro post do Brio no Instagram, no padrão de carrossel que montei para as marcas: uma faixa contínua cortada em slides, cards de vidro, fundo com textura, desfoque como movimento e slides que são vídeo de verdade. Conta o que a cliente faz no app entre uma sessão e outra.",
+      en: "Brio's first Instagram post, in the carousel standard I set up for the brands: one continuous strip cut into slides, glass cards, a textured background, blur as motion and slides that are real video. It shows what the client does in the app between one session and the next.",
+    },
+    feats: [
+      {
+        pt: "Uma faixa só em HTML, cortada em 8 slides de 1080×1350: o anel e as moedas atravessam a emenda de um slide para o outro.",
+        en: "A single HTML strip cut into 8 slides of 1080×1350: the ring and the coins cross the seam from one slide to the next.",
+      },
+      {
+        pt: "Símbolo e moedas em 3D com three.js; os slides 1 e 3 saem como vídeo de 6 s em loop, gravado quadro a quadro com o Playwright e montado com ffmpeg.",
+        en: "The emblem and coins in 3D with three.js; slides 1 and 3 ship as a 6 s looping video, recorded frame by frame with Playwright and stitched with ffmpeg.",
+      },
+      {
+        pt: "Cada tela e número vem da clínica de demonstração do Brio e aparece marcado como exemplo; o post não promete loja, preço nem notificação.",
+        en: "Every screen and number comes from Brio's demo clinic and is labelled as an example; the post promises no app store, price or notification.",
+      },
+      {
+        pt: "Sai com legenda e a palavra-chave para o direct, e o mesmo padrão já rendeu o plano de dezembro, com carrosséis e reels.",
+        en: "It ships with a caption and the keyword for direct messages, and the same standard already produced the December plan, with carousels and reels.",
+      },
+    ],
+    stack: ["Claude Code", "HTML/CSS", "three.js", "Playwright", "ffmpeg"],
+    stats: [
+      { value: "8", label: { pt: "slides", en: "slides" } },
+      { value: "2", label: { pt: "slides em vídeo", en: "video slides" } },
+    ],
+    shots: [],
+    slides: [
+      {
+        ...shot(
+          "marketing/brio/01.webp",
+          "Capa: a cliente sai da sessão e some até a próxima? Com o anel do Brio em 3D, em bronze.",
+          "Cover: does the client leave the session and vanish until the next one? With Brio's 3D bronze ring.",
+        ),
+        video: "/media/marketing/brio/01.mp4",
+      },
+      shot(
+        "marketing/brio/02.webp",
+        "Slide 2: entre uma sessão e outra ficam semanas sem notícia, num calendário de dezembro com duas sessões marcadas.",
+        "Slide 2: between sessions there are weeks with no news, on a December calendar with two sessions marked.",
+      ),
+      {
+        ...shot(
+          "marketing/brio/03.webp",
+          "Slide 3: o Brio leva a clínica pro celular dela, com o app mostrando a próxima sessão e as missões do dia. Dados de exemplo.",
+          "Slide 3: Brio puts the clinic on her phone, with the app showing the next session and the day's missions. Sample data.",
+        ),
+        video: "/media/marketing/brio/03.mp4",
+      },
+      shot(
+        "marketing/brio/04.webp",
+        "Slide 4: missões de cuidado que valem moedas, como beber água e passar protetor solar. Missões de exemplo.",
+        "Slide 4: care missions worth coins, like drinking water and wearing sunscreen. Sample missions.",
+      ),
+      shot(
+        "marketing/brio/05.webp",
+        "Slide 5: as moedas viram recompensa da clínica, com um cupom de desconto da clínica de demonstração.",
+        "Slide 5: coins turn into a clinic reward, with a discount coupon from the demo clinic.",
+      ),
+      shot(
+        "marketing/brio/06.webp",
+        "Slide 6: conteúdo de orientação e a próxima sessão na palma da mão, com o botão de remarcar.",
+        "Slide 6: care content and the next session in the palm of her hand, with the reschedule button.",
+      ),
+      shot(
+        "marketing/brio/07.webp",
+        "Slide 7: o que a clínica tem num lugar só, de agenda e ficha até o app entre sessões.",
+        "Slide 7: what the clinic gets in one place, from schedule and records to the app between sessions.",
+      ),
+      shot(
+        "marketing/brio/08.webp",
+        "Slide 8, chamada final: comenta BRIO e olha seu direct.",
+        "Slide 8, closing call: comment BRIO and check your direct messages.",
+      ),
+    ],
+    links: [],
+  },
+  {
     id: "tutoriais",
     name: "Tutoriais em vídeo",
     group: "marketing",

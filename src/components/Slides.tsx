@@ -6,6 +6,42 @@ import { ui } from "../i18n/strings";
 import { useT } from "../store";
 
 /**
+ * A video slide loops silently, as it does in the feed, but only while it is on
+ * screen; the still is its poster until then.
+ */
+function VideoSlide({ src, poster, label }: { src: string; poster: string; label: string }) {
+  const ref = useRef<HTMLVideoElement>(null);
+  useEffect(() => {
+    const video = ref.current;
+    if (!video) return;
+    video.muted = true;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) video.play().catch(() => {});
+        else video.pause();
+      },
+      { threshold: 0.5 },
+    );
+    observer.observe(video);
+    return () => observer.disconnect();
+  }, []);
+  return (
+    <video
+      ref={ref}
+      src={src}
+      poster={poster}
+      aria-label={label}
+      width={720}
+      height={900}
+      muted
+      loop
+      playsInline
+      preload="metadata"
+    />
+  );
+}
+
+/**
  * A social-media carousel: the slides sit side by side and are swiped,
  * scrolled or stepped with the arrows, the way they would be in the feed.
  */
@@ -53,7 +89,11 @@ export function Slides({ slides, label }: { slides: Shot[]; label: string }) {
       <ol className="slides-track" ref={track} tabIndex={0} aria-label={label}>
         {slides.map((s) => (
           <li key={s.src} className="slide">
-            <img src={s.src} alt={t(s.alt)} loading="lazy" width={720} height={900} />
+            {s.video && !reduce ? (
+              <VideoSlide src={s.video} poster={s.src} label={t(s.alt)} />
+            ) : (
+              <img src={s.src} alt={t(s.alt)} loading="lazy" width={720} height={900} />
+            )}
           </li>
         ))}
       </ol>

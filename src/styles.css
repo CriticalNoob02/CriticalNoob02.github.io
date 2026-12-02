@@ -1097,10 +1097,13 @@ button.shot:hover {
   box-shadow: 0 18px 40px -22px rgb(0 0 0 / var(--p-shadow, 0.55));
 }
 
-.slide img {
+.slide img,
+.slide video {
   display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
 }
 
 .slides-controls {
@@ -1136,10 +1139,6 @@ button.shot:hover {
     flex-basis: 74vw;
   }
 }
-
-/* ------------------------------------------------------------------
-   Small tools: plain two-column list
-------------------------------------------------------------------- */
 
 /* ------------------------------------------------------------------
    About and footer
@@ -1700,6 +1699,24 @@ button.shot:hover {
   --p-body: "Geist Variable", sans-serif;
   --p-headline-tracking: -0.03em;
   --p-shadow: 0.22;
+}
+
+/* Brio on Instagram: the carousel's graphite-olive, porcelain text and bronze */
+[data-theme="briosocial"] {
+  --p-bg: #1d1e1a;
+  --p-surface: #272823;
+  --p-line: #3a3a33;
+  --p-text: #efe9de;
+  --p-muted: #ada594;
+  --p-accent: #d8b07a;
+  --p-accent-ink: #1d1e1a;
+  --p-display: "Marcellus", serif;
+  --p-display-weight: 400;
+  --p-body: "Outfit Variable", sans-serif;
+  --p-brand-size: 2.6rem;
+  --p-headline-tracking: -0.01em;
+  --p-shadow: 0.6;
+  background-image: radial-gradient(ellipse at 70% 0%, rgb(216 176 122 / 0.12), transparent 55%);
 }
 
 /* A dark screening room so the light video frames stand out; blue is the videos' highlight */

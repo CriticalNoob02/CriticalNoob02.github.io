@@ -3,7 +3,8 @@ export type Lang = "pt" | "en";
 /** Text in both languages. The parity test walks every field of this shape. */
 export type T = Record<Lang, string>;
 
-export type Shot = { src: string; alt: T; pixel?: boolean };
+/** An image; `video` (optional) is a silent loop played in its place, with the image as poster. */
+export type Shot = { src: string; alt: T; pixel?: boolean; video?: string };
 
 export type Stat = { value: string; label: T };
 
@@ -32,6 +33,7 @@ export type ThemeId =
   | "mesa"
   | "royale"
   | "carrossel"
+  | "briosocial"
   | "tutoriais";
 
 export type Logo = {

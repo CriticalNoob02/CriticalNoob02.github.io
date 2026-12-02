@@ -40,7 +40,7 @@ describe("content", () => {
       character.portrait,
       ...projects.flatMap((p) => [
         ...p.shots.map((s) => s.src),
-        ...(p.slides ?? []).map((s) => s.src),
+        ...(p.slides ?? []).flatMap((s) => (s.video ? [s.src, s.video] : [s.src])),
         ...(p.logo.src ? [p.logo.src] : []),
       ]),
     ];
