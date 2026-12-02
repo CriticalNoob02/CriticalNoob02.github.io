@@ -9,6 +9,13 @@ export type Stat = { value: string; label: T };
 
 export type Link = { label: T; href: string };
 
+/** Public demo account(s) of a live project, shown with the credentials in the open. */
+export type Demo = {
+  href: string;
+  note: T;
+  logins: { label: T; email: string; password: string }[];
+};
+
 /** Each project paints its section with its own colours and type (see styles.css). */
 export type ThemeId =
   | "radar"
@@ -62,6 +69,7 @@ export type Project = {
   /** Optional phone screenshot laid over the shots. */
   phone?: Shot;
   links: Link[];
+  demo?: Demo;
   /** How the project is built, shown as a layered map under the section. */
   arch?: Architecture;
 };

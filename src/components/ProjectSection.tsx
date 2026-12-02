@@ -2,6 +2,7 @@ import { ArrowUpRight } from "@phosphor-icons/react";
 import { motion, useReducedMotion } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 import type { Project, Shot } from "../content/types";
+import { ui } from "../i18n/strings";
 import { useStore, useT } from "../store";
 import { ArchMap } from "./ArchMap";
 import { ForjaTheming } from "./extras/ForjaTheming";
@@ -158,6 +159,30 @@ export function ProjectSection({ p }: { p: Project }) {
               <ArrowUpRight size={18} weight="bold" aria-hidden="true" />
             </a>
           ))}
+          {p.demo && (
+            <div className="project-demo">
+              <a className="project-link" href={p.demo.href} target="_blank" rel="noreferrer">
+                {t(ui.demoOpen)}
+                <ArrowUpRight size={18} weight="bold" aria-hidden="true" />
+              </a>
+              <p>{t(p.demo.note)}</p>
+              <dl>
+                {p.demo.logins.map((l) => (
+                  <div key={l.email}>
+                    <dt>{t(l.label)}</dt>
+                    <dd>
+                      <span>
+                        {t(ui.demoEmail)}: <code>{l.email}</code>
+                      </span>
+                      <span>
+                        {t(ui.demoPassword)}: <code>{l.password}</code>
+                      </span>
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          )}
         </div>
         {p.arch && <ArchMap arch={p.arch} projectId={p.id} />}
         {Extra && <Extra />}

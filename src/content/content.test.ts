@@ -48,8 +48,15 @@ describe("content", () => {
   });
 
   it("links only to https pages", () => {
-    const hrefs = projects.flatMap((p) => p.links.map((l) => l.href));
+    const hrefs = projects.flatMap((p) => [
+      ...p.links.map((l) => l.href),
+      ...(p.demo ? [p.demo.href] : []),
+    ]);
     for (const h of hrefs) expect(h).toMatch(/^https:\/\//);
+  });
+
+  it("no longer links to the games server, which left the VPS", () => {
+    expect(JSON.stringify(projects)).not.toContain("arena.forjahub.online");
   });
 
   it("draws architecture maps whose links point at real boxes", () => {

@@ -609,6 +609,55 @@ main > section:not(.project) {
   transform: translateY(1px) scale(0.98);
 }
 
+/* public demo: button, one line about it and the logins in the open */
+.project-demo {
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+}
+
+.project-demo p {
+  margin: 0;
+  max-width: 60ch;
+  color: var(--p-muted);
+  font-size: 0.95rem;
+}
+
+.project-demo dl {
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.project-demo dl > div {
+  display: grid;
+  gap: 2px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: var(--p-surface);
+  border: 1px solid var(--p-line);
+}
+
+.project-demo dt {
+  font-weight: 600;
+}
+
+.project-demo dd {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  color: var(--p-muted);
+  font-size: 0.9rem;
+}
+
+.project-demo code {
+  color: var(--p-text);
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+
 /* wide: text across, shots full width, feats in two columns */
 .project-wide .project-text {
   grid-column: 1 / span 8;

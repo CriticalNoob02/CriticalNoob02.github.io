@@ -197,6 +197,20 @@ export const projects: Project[] = [
     links: [
       { label: { pt: "forjahub.online", en: "forjahub.online" }, href: "https://forjahub.online" },
     ],
+    demo: {
+      href: "https://forjahub.online/login",
+      note: {
+        pt: "Conta pronta com plataformas de exemplo e cobrança simulada. Os dados voltam ao original toda madrugada.",
+        en: "A ready account with sample platforms and simulated billing. The data resets every night.",
+      },
+      logins: [
+        {
+          label: { pt: "Construtor", en: "Builder" },
+          email: "demo@forjahub.online",
+          password: "Forja-demo-2026",
+        },
+      ],
+    },
   },
   {
     id: "prosaude",
@@ -352,6 +366,30 @@ export const projects: Project[] = [
         href: "https://basal.forjahub.online",
       },
     ],
+    demo: {
+      href: "https://basal.forjahub.online/painel/entrar",
+      note: {
+        pt: "No painel, os botões de demonstração entram com um clique. Clientes fictícios; os dados voltam ao original toda madrugada.",
+        en: "On the panel, the demo buttons sign you in with one click. Fictional clients; the data resets every night.",
+      },
+      logins: [
+        {
+          label: { pt: "Nutricionista", en: "Nutritionist" },
+          email: "nutricionista.demo@basal.forjahub.online",
+          password: "Basal-demo-2026",
+        },
+        {
+          label: { pt: "Personal trainer", en: "Personal trainer" },
+          email: "personal.demo@basal.forjahub.online",
+          password: "Basal-demo-2026",
+        },
+        {
+          label: { pt: "Cliente (app)", en: "Client (app)" },
+          email: "cliente.demo@basal.forjahub.online",
+          password: "Basal-demo-2026",
+        },
+      ],
+    },
   },
   {
     id: "carrossel",
@@ -560,12 +598,7 @@ export const projects: Project[] = [
         "Blacksmith: forging recipes with materials, gold cost and gear sets.",
       ),
     ],
-    links: [
-      {
-        label: { pt: "Jogar pelo GG77 Launcher", en: "Play through the GG77 Launcher" },
-        href: "https://arena.forjahub.online",
-      },
-    ],
+    links: [],
   },
   {
     id: "gg77",
@@ -632,12 +665,7 @@ export const projects: Project[] = [
         "Player profile with title, level, an achievement showcase and a banner unlocked in game.",
       ),
     ],
-    links: [
-      {
-        label: { pt: "Baixar o launcher", en: "Download the launcher" },
-        href: "https://arena.forjahub.online",
-      },
-    ],
+    links: [],
   },
   {
     id: "tribos",
@@ -695,12 +723,7 @@ export const projects: Project[] = [
         "The room before the match: room code, five banners for the host, a guest and bots, clan choice and pace.",
       ),
     ],
-    links: [
-      {
-        label: { pt: "Jogar pelo GG77 Launcher", en: "Play through the GG77 Launcher" },
-        href: "https://arena.forjahub.online",
-      },
-    ],
+    links: [],
   },
   {
     id: "dawnkeep",
@@ -761,12 +784,7 @@ export const projects: Project[] = [
         true,
       ),
     ],
-    links: [
-      {
-        label: { pt: "Jogar pelo GG77 Launcher", en: "Play through the GG77 Launcher" },
-        href: "https://arena.forjahub.online",
-      },
-    ],
+    links: [],
   },
   {
     id: "corre",
@@ -827,12 +845,7 @@ export const projects: Project[] = [
         true,
       ),
     ],
-    links: [
-      {
-        label: { pt: "Jogar pelo GG77 Launcher", en: "Play through the GG77 Launcher" },
-        href: "https://arena.forjahub.online",
-      },
-    ],
+    links: [],
   },
   {
     id: "arena",
