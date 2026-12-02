@@ -658,6 +658,16 @@ main > section:not(.project) {
   user-select: all;
 }
 
+/* In a wide section the logins sit side by side instead of a tall column. */
+.project-wide .project-demo dl {
+  justify-self: stretch;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.project-wide .project-demo code {
+  font-size: 0.8em;
+}
+
 /* wide: text across, shots full width, feats in two columns */
 .project-wide .project-text {
   grid-column: 1 / span 8;
@@ -689,6 +699,16 @@ main > section:not(.project) {
 .project-split-reverse .shots {
   grid-column: 6 / -1;
   grid-row: 1 / span 2;
+}
+
+/* In a split section the shots ride along while the longer text column scrolls,
+   so a tall text never leaves an empty column beside it. */
+@media (min-width: 901px) {
+  .project-split .shots,
+  .project-split-reverse .shots {
+    position: sticky;
+    top: calc(var(--nav-h) + 32px);
+  }
 }
 
 /* Shots: one main image; the others overlap it and come forward on click */

@@ -294,7 +294,7 @@ export const projects: Project[] = [
     group: "work",
     name: "Basal",
     logo: { src: "/media/logos/basal.svg" },
-    layout: "split",
+    layout: "wide",
     role: { pt: "Produto próprio, no ar", en: "My own product, live" },
     headline: {
       pt: "Um app de saúde e o painel de quem acompanha",
