@@ -701,16 +701,6 @@ main > section:not(.project) {
   grid-row: 1 / span 2;
 }
 
-/* In a split section the shots ride along while the longer text column scrolls,
-   so a tall text never leaves an empty column beside it. */
-@media (min-width: 901px) {
-  .project-split .shots,
-  .project-split-reverse .shots {
-    position: sticky;
-    top: calc(var(--nav-h) + 32px);
-  }
-}
-
 /* Shots: one main image; the others overlap it and come forward on click */
 .shots {
   position: relative;
@@ -1497,20 +1487,24 @@ button.shot:hover {
   --p-shadow: 0.18;
 }
 
+/* Brio: the "Noturno" interface, warm black with bronze metal and a teal glow */
 [data-theme="brio"] {
-  --p-bg: #f2f0eb;
-  --p-surface: #e8e4da;
-  --p-line: #d6cfbf;
-  --p-text: #1d1f1e;
-  --p-muted: #5d5b55;
-  --p-accent: #a87b3f;
-  --p-accent-ink: #ffffff;
+  --p-bg: #12100e;
+  --p-surface: #1b1815;
+  --p-line: #2e2924;
+  --p-text: #efe7da;
+  --p-muted: #a89e8f;
+  --p-accent: #e2b87c;
+  --p-accent-ink: #1a1410;
   --p-display: "Marcellus", serif;
   --p-display-weight: 400;
   --p-body: "Outfit Variable", sans-serif;
   --p-brand-size: 2.6rem;
   --p-headline-tracking: -0.01em;
-  --p-shadow: 0.2;
+  --p-shadow: 0.6;
+  background-image:
+    radial-gradient(ellipse at 25% 0%, rgb(226 184 124 / 0.12), transparent 55%),
+    radial-gradient(ellipse at 100% 100%, rgb(31 110 98 / 0.14), transparent 50%);
 }
 
 [data-theme="forja"] {

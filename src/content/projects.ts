@@ -84,15 +84,15 @@ export const projects: Project[] = [
     name: "Brio",
     group: "work",
     logo: { src: "/media/logos/brio.svg", sub: "GESTÃO E SAÚDE" },
-    layout: "split",
+    layout: "wide",
     role: { pt: "Arquitetura e desenvolvimento", en: "Architecture and development" },
     headline: {
       pt: "Um ERP de clínica e um app para a paciente",
       en: "A clinic ERP and an app for the patient",
     },
     summary: {
-      pt: "Agenda, prontuário, vendas, estoque, financeiro e notas fiscais para clínicas de estética e saúde, mais um app com metas diárias e um companheiro 3D para usar entre as sessões.",
-      en: "Calendar, records, sales, stock, finance and invoices for aesthetics and health clinics, plus an app with daily goals and a 3D companion for between sessions.",
+      pt: "Agenda, prontuário com mapa corporal 3D, vendas, estoque, financeiro e notas fiscais para clínicas de estética e saúde, mais um app com metas diárias e um companheiro 3D para usar entre as sessões. A interface Noturno é escura, com metal e 3D, e cada clínica ajusta o acabamento.",
+      en: "Calendar, records with a 3D body map, sales, stock, finance and invoices for aesthetics and health clinics, plus an app with daily goals and a 3D companion for between sessions. The Noturno interface is dark, with metal and 3D, and each clinic tunes the finish.",
     },
     feats: [
       {
@@ -107,9 +107,18 @@ export const projects: Project[] = [
         pt: "Regra de produto travada por teste: nada no app da paciente piora com o tempo.",
         en: "A product rule locked by a test: nothing in the patient app gets worse over time.",
       },
+      {
+        pt: "Mapa corporal 3D: um clique no corpo acha a área entre 37 e grava o ponto com quantidade e unidade; só as áreas do serviço aceitam clique, e o mapa sai no prontuário impresso.",
+        en: "3D body map: one click on the body finds the area among 37 and stores the point with amount and unit; only the service's areas take clicks, and the map goes into the printed record.",
+      },
+      {
+        pt: "Acabamento por clínica com prévia ao vivo: 7 temas de cor, 4 metais, 3 fontes de título e 3 profundidades de card; o three.js só carrega no login e nas visões gerais.",
+        en: "Per-clinic finish with a live preview: 7 colour themes, 4 metals, 3 title fonts and 3 card depths; three.js only loads on sign-in and the overviews.",
+      },
     ],
     stack: [
       "Next.js",
+      "three.js",
       "Expo",
       "React Native",
       "Express",
@@ -125,19 +134,19 @@ export const projects: Project[] = [
     ],
     shots: [
       shot(
-        "brio/agenda.webp",
-        "Agenda semanal de uma clínica fictícia com atendimentos de estética de três profissionais.",
-        "Weekly calendar of a fictional clinic with aesthetics appointments from three professionals.",
+        "brio/agenda-noturno.webp",
+        "Agenda semanal do Brio no tema escuro Noturno, com atendimentos de três profissionais, status por cor e a linha do horário atual. Dados fictícios.",
+        "Brio's weekly schedule in the dark Noturno theme, with appointments for three professionals, colour-coded statuses and the current-time line. Fictional data.",
       ),
       shot(
-        "brio/financeiro.webp",
-        "Visão geral financeira: entradas, saídas e saldo de seis meses e o caixa do mês. Dados fictícios.",
-        "Financial overview: six months of income, expenses and balance and the month's cash. Fictional data.",
+        "brio/mapa-corporal.webp",
+        "Ficha da cliente na aba Mapa corporal: corpo 3D com pontos de toxina, preenchimento e intradermoterapia na testa, nos lábios e no abdômen, e a lista de pontos por atendimento. Dados fictícios.",
+        "Client record, Body map tab: a 3D body with toxin, filler and intradermotherapy points on the forehead, lips and abdomen, plus the per-visit point list. Fictional data.",
       ),
       shot(
-        "brio/app-paciente.webp",
-        "Painel do app da paciente: uso do app, distribuição por selo de engajamento, moedas e cupons.",
-        "Patient app dashboard: app usage, engagement badge distribution, coins and coupons.",
+        "brio/visao-geral.webp",
+        "Visão geral do Atendimento: barras em degradê de agendamentos e atendimentos em seis meses, funil da agenda e medidor de ocupação. Dados fictícios.",
+        "Atendimento overview: gradient bars of appointments and completed visits over six months, a scheduling funnel and an occupancy gauge. Fictional data.",
       ),
     ],
     links: [],
