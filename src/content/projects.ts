@@ -401,6 +401,102 @@ export const projects: Project[] = [
     },
   },
   {
+    id: "habitta",
+    group: "work",
+    name: "Habitta",
+    logo: { src: "/media/logos/habitta.svg", sub: "CRM PARA IMOBILIÁRIAS" },
+    layout: "wide",
+    role: { pt: "Produto próprio, na reta final", en: "My own product, in the final stretch" },
+    headline: {
+      pt: "Um CRM de imobiliária com cara de canteiro de obra",
+      en: "A real estate CRM that looks like a building site",
+    },
+    summary: {
+      pt: "Para imobiliárias de 2 a 15 corretores que hoje vivem entre planilha e WhatsApp: imóveis, pessoas, funil de negócios, visitas, site público da imobiliária e locação com cobrança, reajuste e repasse. A interface inteira segue o tema de obra, com planta baixa clicável, placas, fita zebrada e carimbos.",
+      en: "For agencies of 2 to 15 brokers who live between spreadsheets and WhatsApp today: listings, people, a deal pipeline, viewings, the agency's public site and rentals with billing, rent adjustment and owner payouts. The whole interface follows a building site theme, with a clickable floor plan, site signs, hazard tape and stamps.",
+    },
+    feats: [
+      {
+        pt: "Locação de ponta a ponta: reajuste pelo índice do contrato com IGP-M, IPCA e INPC buscados no Banco Central, conciliação por extrato OFX, arquivo da DIMOB e informe de rendimentos.",
+        en: "Rentals end to end: adjustment by the contract's index with IGP-M, IPCA and INPC fetched from the Central Bank, reconciliation from OFX statements, the DIMOB tax file and income statements.",
+      },
+      {
+        pt: "Oportunidades: quando um imóvel entra ou baixa de preço, o sistema acha quem combina na base e deixa a mensagem de WhatsApp pronta; cada lead ganha uma nota de calor.",
+        en: "Opportunities: when a listing comes in or drops in price, the system finds who matches in the base and leaves the WhatsApp message ready; every lead gets a heat score.",
+      },
+      {
+        pt: "O corretor no celular: app instalável com notificação push, tarefas do dia, metas e ranking por VGV, negócios e captações.",
+        en: "The broker on the phone: an installable app with push notifications, today's tasks, goals and a ranking by sales volume, deals and new listings.",
+      },
+      {
+        pt: "Propostas com página de impressão, checklist de documentos com arquivos privados, portal do proprietário por link e importação de CSV e XML de portais.",
+        en: "Proposals with a print page, a document checklist with private files, an owner portal by link and import from CSV and portal XML.",
+      },
+    ],
+    stack: [
+      "Next.js 16",
+      "React 19",
+      "Tailwind 4",
+      "three.js",
+      "Express 5",
+      "Prisma 6",
+      "PostgreSQL",
+      "Web Push",
+    ],
+    stats: [
+      { value: "30", label: { pt: "módulos na API", en: "API modules" } },
+      { value: "25", label: { pt: "tabelas", en: "tables" } },
+      { value: "210", label: { pt: "testes automatizados", en: "automated tests" } },
+    ],
+    shots: [
+      shot(
+        "habitta/inicio.webp",
+        "Início do painel: a planta baixa da imobiliária com negócios, agenda, locação, imóveis e pessoas em cada cômodo, e o diário do dia ao lado. Imobiliária fictícia.",
+        "Panel home: the agency's floor plan with deals, schedule, rentals, listings and people in each room, and the day's log beside it. Fictional agency.",
+      ),
+      shot(
+        "habitta/landing.webp",
+        "Página inicial: um tapume com a placa de obra do Habitta e o aviso pintado em estêncil, proibida a entrada de planilhas.",
+        "Landing page: a site hoarding with Habitta's construction sign and a stencilled notice that spreadsheets are not allowed in.",
+      ),
+      shot(
+        "habitta/imoveis.webp",
+        "Catálogo de imóveis com ilustrações, código, bairro, metragem, preço e carimbo de reservado. Dados fictícios.",
+        "Listings catalogue with illustrations, code, neighbourhood, area, price and a reserved stamp. Fictional data.",
+      ),
+    ],
+    phone: shot(
+      "habitta/celular-inicio.webp",
+      "Início da corretora no celular, com a planta baixa e a barra de navegação embaixo. Dados fictícios.",
+      "The broker's home on the phone, with the floor plan and the bottom navigation bar. Fictional data.",
+    ),
+    links: [
+      {
+        label: { pt: "habitta.forjahub.online", en: "habitta.forjahub.online" },
+        href: "https://habitta.forjahub.online",
+      },
+    ],
+    demo: {
+      href: "https://habitta.forjahub.online/entrar",
+      note: {
+        pt: "Na tela de entrar, os botões de demonstração entram com um clique. Imobiliária fictícia em Florianópolis; os dados voltam ao original toda madrugada.",
+        en: "On the sign-in page, the demo buttons sign you in with one click. A fictional agency in Florianópolis; the data resets every night.",
+      },
+      logins: [
+        {
+          label: { pt: "Dona da imobiliária", en: "Agency owner" },
+          email: "dono.demo@habitta.forjahub.online",
+          password: "Habitta-demo-2026",
+        },
+        {
+          label: { pt: "Corretora", en: "Broker" },
+          email: "corretor.demo@habitta.forjahub.online",
+          password: "Habitta-demo-2026",
+        },
+      ],
+    },
+  },
+  {
     id: "carrossel",
     name: "Forja Hub",
     group: "marketing",

@@ -1565,6 +1565,38 @@ button.shot:hover {
   background-image: radial-gradient(ellipse at 85% 0%, rgb(46 94 70 / 0.08), transparent 55%);
 }
 
+/* Habitta "Canteiro": the hoarding's ink blue, site-sign yellow, a blueprint grid and hazard tape */
+[data-theme="habitta"] {
+  --p-bg: #15233f;
+  --p-surface: #1d2d4d;
+  --p-line: #33456b;
+  --p-text: #f3f2ee;
+  --p-muted: #b4bdd0;
+  --p-accent: #f2b705;
+  --p-accent-ink: #15233f;
+  --p-display: "Big Shoulders Variable", sans-serif;
+  --p-display-weight: 800;
+  --p-body: "Schibsted Grotesk Variable", sans-serif;
+  --p-headline-tracking: 0;
+  --p-headline-leading: 1;
+  --p-shadow: 0.5;
+  background-image:
+    repeating-linear-gradient(-45deg, #f2b705 0 14px, #15233f 14px 28px),
+    linear-gradient(rgb(255 255 255 / 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 0.05) 1px, transparent 1px);
+  background-size:
+    100% 10px,
+    48px 48px,
+    48px 48px;
+  background-repeat: no-repeat, repeat, repeat;
+}
+
+[data-theme="habitta"] .brand-name {
+  font-family: "Big Shoulders Stencil Variable", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
 /* The launcher's graphite glass and neon accent */
 [data-theme="gg77"] {
   --p-bg: #0f1116;

@@ -24,6 +24,7 @@ export type ThemeId =
   | "forja"
   | "prosaude"
   | "basal"
+  | "habitta"
   | "idle"
   | "gg77"
   | "tribos"

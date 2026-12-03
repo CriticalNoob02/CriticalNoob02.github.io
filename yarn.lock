@@ -230,6 +230,16 @@
   resolved "https://registry.yarnpkg.com/@fontsource-variable/anybody/-/anybody-5.3.0.tgz#92bc797f8bd2ad0bd0a2c15cfe7a9005f61235c2"
   integrity sha512-3u/FSV3mGv9xW3x+CdK9lAZYT1Y3NaRA1bexeoIuk9s5QE8sD8OOTcofvpPx0Z6M0Fq1WAJ06ZAw8hivdRQWHQ==
 
+"@fontsource-variable/big-shoulders-stencil@5.3.0":
+  version "5.3.0"
+  resolved "https://registry.yarnpkg.com/@fontsource-variable/big-shoulders-stencil/-/big-shoulders-stencil-5.3.0.tgz#e1da4c5d0c59c80ff5bce73f938de4c026cb3471"
+  integrity sha512-M722iR7TPc+CDhj5kI0rsTo1IS+vh5AbTY+p2Ee507tgbqD/ElbuQzR32VRuYYqonG50VFoas5+rWSd84RHmKQ==
+
+"@fontsource-variable/big-shoulders@5.3.0":
+  version "5.3.0"
+  resolved "https://registry.yarnpkg.com/@fontsource-variable/big-shoulders/-/big-shoulders-5.3.0.tgz#b6be30b6bb64a549d78afb94ad3f42cb6a908e3a"
+  integrity sha512-b6JtGj6cqvOO5RLuzqLOoiG1ojTHhM8hNDmqbwQXmWCcQumP0gzHXgYviAooZZWLtEvOoX/EHboa+6/Nx2n9ng==
+
 "@fontsource-variable/bricolage-grotesque@5.3.0":
   version "5.3.0"
   resolved "https://registry.yarnpkg.com/@fontsource-variable/bricolage-grotesque/-/bricolage-grotesque-5.3.0.tgz#9734016f851d1790bf49c095f59a5e8447814d00"
@@ -264,6 +274,11 @@
   version "5.3.0"
   resolved "https://registry.yarnpkg.com/@fontsource-variable/outfit/-/outfit-5.3.0.tgz#1106061dd413b77faf72a8acfb635b01fc33d362"
   integrity sha512-fPb5XnYK0k7SbR++HEmm4+ZqDszmLKQ+sPRUr8oQ/KNC0vy6r6hazJFe8iYozv4cqlHbvJ/JECkJWrfDodUMVQ==
+
+"@fontsource-variable/schibsted-grotesk@5.3.0":
+  version "5.3.0"
+  resolved "https://registry.yarnpkg.com/@fontsource-variable/schibsted-grotesk/-/schibsted-grotesk-5.3.0.tgz#0d2e4f8af8b7c95583f6377f57e0a1b922b8aa54"
+  integrity sha512-ndS6H/KICWANchlHF3q4UdZD+xrZ3Ji0rUobIuXlgvDUzDfqZDsVuXPXZb636nJZMHE9zZ9Fmwgqazm8hMB50Q==
 
 "@fontsource-variable/source-sans-3@5.3.0":
   version "5.3.0"

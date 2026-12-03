@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <pattern id="fina" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#fff" stroke-opacity=".035" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="grossa" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="512" height="512" fill="#15233f"/>
+  <rect width="512" height="512" fill="url(#fina)"/>
+  <rect width="512" height="512" fill="url(#grossa)"/>
+  <path d="M206 100V178M306 100V178" stroke="#fff" stroke-opacity=".6" stroke-width="5"/>
+  <rect x="136" y="176" width="240" height="210" rx="10" fill="#f2b705"/>
+  <path d="M196 208h46v54h28v-54h46v148h-46v-58h-28v58h-46z" fill="#15233f"/>
+</svg>
