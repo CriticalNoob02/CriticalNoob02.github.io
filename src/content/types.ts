@@ -25,6 +25,7 @@ export type ThemeId =
   | "prosaude"
   | "basal"
   | "habitta"
+  | "educaralho"
   | "idle"
   | "gg77"
   | "tribos"
@@ -35,6 +36,7 @@ export type ThemeId =
   | "royale"
   | "carrossel"
   | "briosocial"
+  | "educasocial"
   | "tutoriais";
 
 export type Logo = {

@@ -497,6 +497,119 @@ export const projects: Project[] = [
     },
   },
   {
+    id: "educaralho",
+    group: "work",
+    name: "Educaralho",
+    logo: { src: "/media/logos/educaralho.png", sub: "GESTÃO ESCOLAR" },
+    layout: "wide",
+    role: {
+      pt: "Projeto de portfólio, no ar em demonstração",
+      en: "Portfolio project, live as a demo",
+    },
+    headline: {
+      pt: "Gestão escolar de uma rede municipal, a partir de um edital real",
+      en: "School management for a city network, built from a real tender",
+    },
+    summary: {
+      pt: "Construído a partir do termo de referência de um pregão de prefeitura com 977 requisitos, começando pelo que a banca testa ao vivo na prova de conceito. Liga a secretaria, as escolas, os professores e as famílias num sistema só, com o visual de caderno: lousa, papel e marca-texto. Cobre uma parte do edital, não os 977 itens.",
+      en: "Built from the terms of reference of a city tender with 977 requirements, starting with what the panel tests live in the proof of concept. It connects the education department, schools, teachers and families in one system, with a notebook look: blackboard, paper and highlighter. It covers part of the tender, not all 977 items.",
+    },
+    feats: [
+      {
+        pt: "Central de vagas: inscrição pela internet, fila por idade com prioridade para criança com deficiência, Bolsa Família e irmão na rede, e distribuição pelas escolas que a família escolheu ou a mais perto de casa.",
+        en: "Place allocation: online sign-up, a queue per age with priority for children with disabilities, Bolsa Família and siblings in the network, and allocation to the schools the family chose or the nearest one to home.",
+      },
+      {
+        pt: "Diário de classe: chamada, conteúdo da aula ligado à BNCC, notas e planejamento que a direção aprova; o quadro de horários se monta sozinho sem pôr o mesmo professor em duas turmas na mesma hora.",
+        en: "Class diary: attendance, lesson content linked to the national curriculum, grades and plans the school head approves; the timetable builds itself without putting a teacher in two classes at the same time.",
+      },
+      {
+        pt: "Portal da família no celular: boletim, faltas, comunicados com confirmação de leitura e o ônibus escolar no mapa, com a posição simulada.",
+        en: "Family portal on the phone: report card, absences, notices with read receipts and the school bus on the map, with a simulated position.",
+      },
+      {
+        pt: "Indicadores do VAAR por escola: diferença de aprovação e de abandono entre alunos brancos e negros e entre famílias com e sem Bolsa Família, que conta para o repasse extra do Fundeb.",
+        en: "VAAR indicators per school: the gap in pass and dropout rates between white and Black students and between families with and without Bolsa Família, which counts towards extra Fundeb funding.",
+      },
+    ],
+    stack: [
+      "Next.js 16",
+      "React 19",
+      "Tailwind 4",
+      "Express 5",
+      "Prisma 6",
+      "PostgreSQL",
+      "Docker",
+    ],
+    stats: [
+      { value: "977", label: { pt: "requisitos no edital", en: "requirements in the tender" } },
+      { value: "5", label: { pt: "perfis de acesso", en: "access profiles" } },
+      { value: "78", label: { pt: "testes automatizados", en: "automated tests" } },
+    ],
+    shots: [
+      shot(
+        "educaralho/inicio.webp",
+        "Início da professora: a lousa com a turma que ainda não fez a chamada de hoje e o botão para fazer, as próximas datas e os últimos comunicados. Rede fictícia.",
+        "The teacher's home: the blackboard with the class still missing today's attendance and the button to take it, the coming dates and the latest notices. Fictional network.",
+      ),
+      shot(
+        "educaralho/vagas.webp",
+        "Central de vagas: crianças na fila, vagas livres e chamadas por idade, com as regras de quem passa na frente. Dados inventados.",
+        "Place allocation centre: children in the queue, free places and calls per age, with the rules for who goes first. Made-up data.",
+      ),
+      shot(
+        "educaralho/indicadores.webp",
+        "Indicadores da rede: matriculados, presença, aprovação e abandono, e a diferença entre alunos brancos e negros e entre famílias com e sem Bolsa Família. Dados inventados.",
+        "Network indicators: enrolments, attendance, pass and dropout rates, and the gap between white and Black students and between families with and without Bolsa Família. Made-up data.",
+      ),
+    ],
+    phone: shot(
+      "educaralho/celular-familia.webp",
+      "Portal da família no celular: próximas datas, frequência do filho e o começo do boletim. Dados inventados.",
+      "Family portal on the phone: coming dates, the child's attendance and the start of the report card. Made-up data.",
+    ),
+    links: [
+      {
+        label: { pt: "educaralho.forjahub.online", en: "educaralho.forjahub.online" },
+        href: "https://educaralho.forjahub.online",
+      },
+    ],
+    demo: {
+      href: "https://educaralho.forjahub.online/entrar",
+      note: {
+        pt: "Na tela de entrar, cada perfil entra com um clique. Rede municipal fictícia; os dados voltam ao original toda madrugada.",
+        en: "On the sign-in page, each profile signs in with one click. A fictional city network; the data resets every night.",
+      },
+      logins: [
+        {
+          label: { pt: "Secretaria de Educação", en: "Education department" },
+          email: "secretaria.demo@escola.forjahub.online",
+          password: "Escola-demo-2026",
+        },
+        {
+          label: { pt: "Diretora de escola", en: "School head" },
+          email: "diretora.demo@escola.forjahub.online",
+          password: "Escola-demo-2026",
+        },
+        {
+          label: { pt: "Secretaria escolar", en: "School office" },
+          email: "secretario.demo@escola.forjahub.online",
+          password: "Escola-demo-2026",
+        },
+        {
+          label: { pt: "Professora", en: "Teacher" },
+          email: "professora.demo@escola.forjahub.online",
+          password: "Escola-demo-2026",
+        },
+        {
+          label: { pt: "Família", en: "Family" },
+          email: "familia.demo@escola.forjahub.online",
+          password: "Escola-demo-2026",
+        },
+      ],
+    },
+  },
+  {
     id: "carrossel",
     name: "Forja Hub",
     group: "marketing",
@@ -665,6 +778,98 @@ export const projects: Project[] = [
         "marketing/brio/08.webp",
         "Slide 8, chamada final: comenta BRIO e olha seu direct.",
         "Slide 8, closing call: comment BRIO and check your direct messages.",
+      ),
+    ],
+    links: [],
+  },
+  {
+    id: "educasocial",
+    name: "Educaralho",
+    group: "marketing",
+    logo: { src: "/media/logos/educaralho.png", sub: "INSTAGRAM" },
+    layout: "wide",
+    role: {
+      pt: "Divulgação feita com Claude Code",
+      en: "Social content made with Claude Code",
+    },
+    headline: {
+      pt: "Do zero ao ar em um dia, contado em oito slides",
+      en: "From zero to live in one day, told in eight slides",
+    },
+    summary: {
+      pt: "Post de lançamento do Educaralho, no mesmo padrão de carrossel das outras marcas e no tema caderno do app: lousa, papel, marca-texto e um lápis em 3D. Conta de onde o sistema veio e o que ele já faz, com telas reais da demonstração.",
+      en: "Educaralho's launch post, in the same carousel standard as the other brands and in the app's notebook theme: blackboard, paper, highlighter and a 3D pencil. It tells where the system came from and what it already does, with real screens from the demo.",
+    },
+    feats: [
+      {
+        pt: "Telas reais do app, capturadas em 2x com o Playwright a partir da demonstração, em que a rede, as escolas e os alunos são inventados.",
+        en: "Real app screens, captured at 2x with Playwright from the demo, where the network, schools and students are made up.",
+      },
+      {
+        pt: "Dois slides em vídeo de 6 s: o lápis 3D girando no pó de giz na capa e o quadro de horários se montando sozinho no slide 5.",
+        en: "Two 6 s video slides: the 3D pencil spinning in chalk dust on the cover and the timetable building itself on slide 5.",
+      },
+      {
+        pt: "Os fatos ficam anotados junto do post: o edital tem 977 requisitos, o sistema cobre uma parte e nenhum slide diz o contrário.",
+        en: "The facts are written down next to the post: the tender has 977 requirements, the system covers part of it and no slide says otherwise.",
+      },
+      {
+        pt: "Sai com legenda e a palavra-chave ESCOLA para o direct, que responde com o link da demonstração.",
+        en: "It ships with a caption and the keyword ESCOLA for direct messages, which replies with the demo link.",
+      },
+    ],
+    stack: ["Claude Code", "HTML/CSS", "three.js", "Playwright", "ffmpeg"],
+    stats: [
+      { value: "8", label: { pt: "slides", en: "slides" } },
+      { value: "2", label: { pt: "slides em vídeo", en: "video slides" } },
+    ],
+    shots: [],
+    slides: [
+      {
+        ...shot(
+          "marketing/educaralho/01.webp",
+          "Capa: sistema de gestão escolar do zero ao ar em 1 dia, com um lápis 3D girando no pó de giz.",
+          "Cover: a school management system from zero to live in 1 day, with a 3D pencil spinning in chalk dust.",
+        ),
+        video: "/media/marketing/educaralho/01.mp4",
+      },
+      shot(
+        "marketing/educaralho/02.webp",
+        "Slide 2: a base foi um edital real de prefeitura com 977 requisitos, com dois itens do termo de referência marcados.",
+        "Slide 2: the base was a real city tender with 977 requirements, with two items of the terms of reference ticked.",
+      ),
+      shot(
+        "marketing/educaralho/03.webp",
+        "Slide 3: quem usa a tela não é de TI, com a lousa da secretaria e um botão que diz o que faz. Dados inventados.",
+        "Slide 3: the people using the screen are not IT people, with the department's blackboard and a button that says what it does. Made-up data.",
+      ),
+      shot(
+        "marketing/educaralho/04.webp",
+        "Slide 4: a fila da creche sai na ordem certa, com a tela de distribuir as vagas. Dados inventados.",
+        "Slide 4: the nursery queue comes out in the right order, with the place allocation screen. Made-up data.",
+      ),
+      {
+        ...shot(
+          "marketing/educaralho/05.webp",
+          "Slide 5: o quadro de aulas se monta sozinho, sem pôr o mesmo professor em duas turmas na mesma hora.",
+          "Slide 5: the timetable builds itself, without putting a teacher in two classes at the same time.",
+        ),
+        video: "/media/marketing/educaralho/05.mp4",
+      },
+      shot(
+        "marketing/educaralho/06.webp",
+        "Slide 6: a família vê nota, falta e recado no celular. Dados inventados.",
+        "Slide 6: the family sees grades, absences and notes on the phone. Made-up data.",
+      ),
+      shot(
+        "marketing/educaralho/07.webp",
+        "Slide 7: o que a rede tem num lugar só, do diário aos indicadores do VAAR.",
+        "Slide 7: what the network gets in one place, from the class diary to the VAAR indicators.",
+      ),
+      shot(
+        "marketing/educaralho/08.webp",
+        "Slide 8, chamada final: comenta ESCOLA e olha seu direct.",
+        "Slide 8, closing call: comment ESCOLA and check your direct messages.",
       ),
     ],
     links: [],

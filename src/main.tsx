@@ -25,6 +25,8 @@ import "@fontsource/vt323/400.css";
 import "@fontsource-variable/big-shoulders";
 import "@fontsource-variable/big-shoulders-stencil";
 import "@fontsource-variable/schibsted-grotesk";
+import "@fontsource/atkinson-hyperlegible/400.css";
+import "@fontsource/atkinson-hyperlegible/700.css";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { App } from "./App";

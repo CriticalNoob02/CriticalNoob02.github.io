@@ -1597,6 +1597,46 @@ button.shot:hover {
   letter-spacing: 0.02em;
 }
 
+/* Educaralho "caderno": ruled paper, a red margin, blackboard green and ballpoint blue */
+[data-theme="educaralho"] {
+  --p-bg: #f5f1e6;
+  --p-surface: #fffdf8;
+  --p-line: #e4ddca;
+  --p-text: #1f2330;
+  --p-muted: #4b5163;
+  --p-accent: #213a30;
+  --p-accent-ink: #f3f0e6;
+  --p-display: "Fraunces Variable", serif;
+  --p-display-weight: 600;
+  --p-body: "Atkinson Hyperlegible", sans-serif;
+  --p-headline-tracking: -0.02em;
+  --p-shadow: 0.18;
+  background-image:
+    linear-gradient(90deg, transparent 56px, rgb(192 57 43 / 0.35) 56px 58px, transparent 58px),
+    repeating-linear-gradient(transparent 0 31px, rgb(37 70 163 / 0.08) 31px 32px);
+}
+
+[data-theme="educaralho"] .project-stats dd {
+  color: #2546a3;
+}
+
+/* Educaralho on Instagram: the blackboard of the posts, chalk white and highlighter yellow */
+[data-theme="educasocial"] {
+  --p-bg: #24392f;
+  --p-surface: #2d4b3f;
+  --p-line: #3f5f51;
+  --p-text: #f3f0e6;
+  --p-muted: #b9c7bd;
+  --p-accent: #f6dd45;
+  --p-accent-ink: #1f2330;
+  --p-display: "Fraunces Variable", serif;
+  --p-display-weight: 600;
+  --p-body: "Atkinson Hyperlegible", sans-serif;
+  --p-headline-tracking: -0.02em;
+  --p-shadow: 0.6;
+  background-image: radial-gradient(ellipse at 30% 0%, rgb(246 221 69 / 0.08), transparent 55%);
+}
+
 /* The launcher's graphite glass and neon accent */
 [data-theme="gg77"] {
   --p-bg: #0f1116;
