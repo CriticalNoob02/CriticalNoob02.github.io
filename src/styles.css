@@ -1637,6 +1637,53 @@ button.shot:hover {
   background-image: radial-gradient(ellipse at 30% 0%, rgb(246 221 69 / 0.08), transparent 55%);
 }
 
+/* Cidadão+: cool glass scene, purple enamel for action, green enamel for "it worked" */
+[data-theme="cidadao"] {
+  --p-bg: #e6ebf3;
+  --p-surface: rgb(255 255 255 / 0.7);
+  --p-line: rgb(10 16 40 / 0.12);
+  --p-text: #070b18;
+  --p-muted: #434d69;
+  --p-accent: #5a2de0;
+  --p-accent-ink: #ffffff;
+  --p-display: "Bricolage Grotesque Variable", sans-serif;
+  --p-display-weight: 800;
+  --p-body: "Figtree Variable", sans-serif;
+  --p-headline-tracking: -0.03em;
+  --p-shadow: 0.2;
+  background-image:
+    radial-gradient(ellipse 45% 55% at 96% 8%, rgb(106 60 240 / 0.22), transparent 70%),
+    radial-gradient(ellipse 40% 50% at 2% 92%, rgb(20 201 133 / 0.2), transparent 70%),
+    radial-gradient(circle at 1.5px 1.5px, rgb(10 16 40 / 0.08) 1.4px, transparent 1.6px);
+  background-size:
+    100% 100%,
+    100% 100%,
+    26px 26px;
+}
+
+[data-theme="cidadao"] .project-stats dd {
+  color: #04603c;
+}
+
+/* Cidadão+ on Instagram: the same scene, a touch more enamel */
+[data-theme="cidadaosocial"] {
+  --p-bg: #dfe5f0;
+  --p-surface: rgb(255 255 255 / 0.66);
+  --p-line: rgb(10 16 40 / 0.12);
+  --p-text: #070b18;
+  --p-muted: #434d69;
+  --p-accent: #5a2de0;
+  --p-accent-ink: #ffffff;
+  --p-display: "Bricolage Grotesque Variable", sans-serif;
+  --p-display-weight: 800;
+  --p-body: "Figtree Variable", sans-serif;
+  --p-headline-tracking: -0.03em;
+  --p-shadow: 0.24;
+  background-image:
+    radial-gradient(ellipse 50% 60% at 8% 0%, rgb(20 201 133 / 0.22), transparent 70%),
+    radial-gradient(ellipse 45% 55% at 95% 100%, rgb(106 60 240 / 0.24), transparent 70%);
+}
+
 /* The launcher's graphite glass and neon accent */
 [data-theme="gg77"] {
   --p-bg: #0f1116;

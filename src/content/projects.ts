@@ -610,6 +610,105 @@ export const projects: Project[] = [
     },
   },
   {
+    id: "cidadao",
+    group: "work",
+    name: "Cidadão+",
+    logo: { src: "/media/logos/cidadao.svg", sub: "WHATSAPP OFICIAL DA SAÚDE" },
+    layout: "wide",
+    role: {
+      pt: "Projeto de portfólio, no ar em demonstração",
+      en: "Portfolio project, live as a demo",
+    },
+    headline: {
+      pt: "O WhatsApp oficial de uma secretaria de saúde, a partir de um edital real",
+      en: "A health department's official WhatsApp, built from a real tender",
+    },
+    summary: {
+      pt: "Construído a partir do termo de referência de um pregão de prefeitura para atendimento da Saúde pelo WhatsApp oficial com IA, item por item da prova de conceito. O cidadão conversa pelo WhatsApp que já usa; a equipe atende num painel de vidro sobre esmalte verde e roxo. Na demonstração o número é simulado: a integração com a API oficial da Meta está pronta e falta a aprovação do app.",
+      en: "Built from the terms of reference of a city tender for a health department's official WhatsApp with AI, item by item of the proof of concept. Citizens chat on the WhatsApp they already use; the team works in a glass panel over green and purple enamel. In the demo the number is simulated: the integration with Meta's official API is ready and the app approval is pending.",
+    },
+    feats: [
+      {
+        pt: "Chatbot de menu com aceite da LGPD antes da primeira pergunta, respostas na hora e passagem para a fila do setor certo, com protocolo.",
+        en: "Menu chatbot that asks for data protection consent before the first question, answers right away and hands over to the right department's queue, with a protocol number.",
+      },
+      {
+        pt: "Fila por setor com tempo de espera à vista, transferência entre atendentes, retornos pedidos pelo cidadão e nota no fim do atendimento.",
+        en: "A queue per department with the waiting time in sight, transfers between agents, call-backs requested by the citizen and a rating at the end.",
+      },
+      {
+        pt: "Disparos, pesquisas, formulários e assinatura de documentos pelo WhatsApp, com código de conferência pública.",
+        en: "Broadcasts, surveys, forms and document signing over WhatsApp, with a public verification code.",
+      },
+      {
+        pt: "Emergência por vídeo direto no navegador, sem instalar aplicativo, tocando para vários atendentes ao mesmo tempo e com a localização de quem chamou.",
+        en: "Emergency video calls straight from the browser, with no app to install, ringing several agents at once and showing the caller's location.",
+      },
+    ],
+    stack: [
+      "Next.js 16",
+      "React 19",
+      "Tailwind 4",
+      "Express 5",
+      "Prisma 6",
+      "PostgreSQL",
+      "WebRTC",
+      "Docker",
+    ],
+    stats: [
+      { value: "121", label: { pt: "itens da prova de conceito", en: "proof of concept items" } },
+      { value: "2", label: { pt: "dias do edital ao ar", en: "days from tender to live" } },
+      { value: "414", label: { pt: "testes automatizados", en: "automated tests" } },
+    ],
+    shots: [
+      shot(
+        "cidadao/atendimento.webp",
+        "Atendimento: a fila como senhas com o tempo de espera, a conversa de quem está esperando com o caminho que fez no robô, e o protocolo e o aceite da LGPD ao lado. Dados inventados.",
+        "Service desk: the queue as tickets with the waiting time, the conversation of the person waiting with the path they took through the bot, and the protocol and consent beside it. Made-up data.",
+      ),
+      shot(
+        "cidadao/painel.webp",
+        "Painel da secretaria: quem está na fila, em atendimento e com o robô agora, protocolos do dia, espera média e NPS, e atendimentos por dia e por setor. Dados inventados.",
+        "Department dashboard: who is in the queue, being served and with the bot right now, today's protocols, average wait and NPS, and conversations per day and per department. Made-up data.",
+      ),
+      shot(
+        "cidadao/chatbot.webp",
+        "Chatbot: o menu que o cidadão recebe, com opções que respondem na hora, abrem mais opções ou passam a conversa para a fila de um setor. Secretaria fictícia.",
+        "Chatbot: the menu citizens get, with options that answer right away, open more options or pass the conversation to a department's queue. Fictional department.",
+      ),
+    ],
+    phone: shot(
+      "cidadao/celular-fila.webp",
+      "Fila de atendimento no celular, com as senhas e o tempo de espera de cada cidadão. Dados inventados.",
+      "The service queue on a phone, with each citizen's ticket and waiting time. Made-up data.",
+    ),
+    links: [
+      {
+        label: { pt: "cidadaomais.forjahub.online", en: "cidadaomais.forjahub.online" },
+        href: "https://cidadaomais.forjahub.online",
+      },
+    ],
+    demo: {
+      href: "https://cidadaomais.forjahub.online/entrar",
+      note: {
+        pt: "Secretaria de saúde fictícia com o WhatsApp simulado: o Simulador do painel faz o papel do celular do cidadão. Os dados voltam ao original toda madrugada.",
+        en: "A fictional health department with a simulated WhatsApp: the panel's Simulator plays the citizen's phone. The data resets every night.",
+      },
+      logins: [
+        {
+          label: { pt: "Gestora", en: "Manager" },
+          email: "gestora.demo@cidadaomais.forjahub.online",
+          password: "Cidadao-demo-2026",
+        },
+        {
+          label: { pt: "Atendente", en: "Agent" },
+          email: "atendente.demo@cidadaomais.forjahub.online",
+          password: "Cidadao-demo-2026",
+        },
+      ],
+    },
+  },
+  {
     id: "carrossel",
     name: "Forja Hub",
     group: "marketing",
@@ -870,6 +969,98 @@ export const projects: Project[] = [
         "marketing/educaralho/08.webp",
         "Slide 8, chamada final: comenta ESCOLA e olha seu direct.",
         "Slide 8, closing call: comment ESCOLA and check your direct messages.",
+      ),
+    ],
+    links: [],
+  },
+  {
+    id: "cidadaosocial",
+    name: "Cidadão+",
+    group: "marketing",
+    logo: { src: "/media/logos/cidadao.svg", sub: "INSTAGRAM" },
+    layout: "wide",
+    role: {
+      pt: "Divulgação feita com Claude Code",
+      en: "Social content made with Claude Code",
+    },
+    headline: {
+      pt: "Do edital ao ar em dois dias, contado em oito slides",
+      en: "From tender to live in two days, told in eight slides",
+    },
+    summary: {
+      pt: 'Post de lançamento do Cidadão+, no mesmo padrão de carrossel das outras marcas e no tema claro do app: vidro sobre esmalte verde e roxo, com o "+" e o balão de conversa em 3D. Conta de onde o sistema veio e o que ele já faz, com telas e conversas reais da demonstração.',
+      en: "Cidadão+'s launch post, in the same carousel standard as the other brands and in the app's light theme: glass over green and purple enamel, with the \"+\" and the chat bubble in 3D. It tells where the system came from and what it already does, with real screens and conversations from the demo.",
+    },
+    feats: [
+      {
+        pt: "Telas reais capturadas em 2x com o Playwright na demonstração pública, e a conversa com o robô copiada texto por texto de um teste no simulador do app.",
+        en: "Real screens captured at 2x with Playwright on the public demo, and the bot conversation copied word for word from a test in the app's simulator.",
+      },
+      {
+        pt: 'Dois slides em vídeo de 6 s: o "+" e o balão em esmalte girando na capa e a conversa com o robô acontecendo no slide 5.',
+        en: 'Two 6 s video slides: the enamel "+" and chat bubble turning on the cover and the bot conversation happening on slide 5.',
+      },
+      {
+        pt: "Os fatos ficam anotados junto do post: os itens citados são do edital, o número de WhatsApp da demonstração é simulado e a legenda diz isso.",
+        en: "The facts are written down next to the post: the quoted items come from the tender, the demo's WhatsApp number is simulated and the caption says so.",
+      },
+      {
+        pt: "Sai com legenda e a palavra-chave SAÚDE para o direct, que responde com o link da demonstração.",
+        en: "It ships with a caption and the keyword SAÚDE for direct messages, which replies with the demo link.",
+      },
+    ],
+    stack: ["Claude Code", "HTML/CSS", "three.js", "Playwright", "ffmpeg"],
+    stats: [
+      { value: "8", label: { pt: "slides", en: "slides" } },
+      { value: "2", label: { pt: "slides em vídeo", en: "video slides" } },
+    ],
+    shots: [],
+    slides: [
+      {
+        ...shot(
+          "marketing/cidadao/01.webp",
+          'Capa: o WhatsApp oficial da Saúde do edital ao ar em 2 dias, com o "+" e o balão de conversa em esmalte.',
+          'Cover: the health department\'s official WhatsApp from tender to live in 2 days, with the enamel "+" and chat bubble.',
+        ),
+        video: "/media/marketing/cidadao/01.mp4",
+      },
+      shot(
+        "marketing/cidadao/02.webp",
+        "Slide 2: a base foi um edital real de prefeitura com 121 itens de prova, com dois itens do termo de referência marcados.",
+        "Slide 2: the base was a real city tender with 121 proof items, with two items of the terms of reference ticked.",
+      ),
+      shot(
+        "marketing/cidadao/03.webp",
+        "Slide 3: e a LGPD? O robô pede o aceite antes de tudo, na conversa real do simulador. Dados inventados.",
+        "Slide 3: what about data protection? The bot asks for consent first, in the real simulator conversation. Made-up data.",
+      ),
+      shot(
+        "marketing/cidadao/04.webp",
+        "Slide 4: a fila mostra quem espera há mais tempo, com as senhas da tela de atendimento. Dados inventados.",
+        "Slide 4: the queue shows who has waited longest, with the tickets from the service screen. Made-up data.",
+      ),
+      {
+        ...shot(
+          "marketing/cidadao/05.webp",
+          "Slide 5: o robô responde na hora, 24 horas, com a conversa da vacinação acontecendo no celular.",
+          "Slide 5: the bot answers right away, around the clock, with the vaccination conversation happening on the phone.",
+        ),
+        video: "/media/marketing/cidadao/05.mp4",
+      },
+      shot(
+        "marketing/cidadao/06.webp",
+        "Slide 6: a secretaria vê fila, espera e nota ao vivo, com o painel e o NPS. Dados inventados.",
+        "Slide 6: the department sees queue, wait and rating live, with the dashboard and the NPS. Made-up data.",
+      ),
+      shot(
+        "marketing/cidadao/07.webp",
+        "Slide 7: o que a Saúde tem num lugar só, da fila com protocolo à emergência por vídeo.",
+        "Slide 7: what the health department gets in one place, from the queue with protocols to emergency video calls.",
+      ),
+      shot(
+        "marketing/cidadao/08.webp",
+        "Slide 8, chamada final: comenta SAÚDE e olha seu direct.",
+        "Slide 8, closing call: comment SAÚDE and check your direct messages.",
       ),
     ],
     links: [],

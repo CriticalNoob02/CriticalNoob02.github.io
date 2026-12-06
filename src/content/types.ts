@@ -26,6 +26,7 @@ export type ThemeId =
   | "basal"
   | "habitta"
   | "educaralho"
+  | "cidadao"
   | "idle"
   | "gg77"
   | "tribos"
@@ -37,6 +38,7 @@ export type ThemeId =
   | "carrossel"
   | "briosocial"
   | "educasocial"
+  | "cidadaosocial"
   | "tutoriais";
 
 export type Logo = {
