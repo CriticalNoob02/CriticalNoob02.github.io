@@ -507,12 +507,12 @@ export const projects: Project[] = [
       en: "Portfolio project, live as a demo",
     },
     headline: {
-      pt: "Gestão escolar de uma rede municipal, a partir de um edital real",
-      en: "School management for a city network, built from a real tender",
+      pt: "Gestão escolar de uma rede municipal, do zero ao ar em um dia",
+      en: "School management for a city network, from zero to live in one day",
     },
     summary: {
-      pt: "Construído a partir do termo de referência de um pregão de prefeitura com 977 requisitos, começando pelo que a banca testa ao vivo na prova de conceito. Liga a secretaria, as escolas, os professores e as famílias num sistema só, com o visual de caderno: lousa, papel e marca-texto. Cobre uma parte do edital, não os 977 itens.",
-      en: "Built from the terms of reference of a city tender with 977 requirements, starting with what the panel tests live in the proof of concept. It connects the education department, schools, teachers and families in one system, with a notebook look: blackboard, paper and highlighter. It covers part of the tender, not all 977 items.",
+      pt: "Um sistema só para a secretaria de educação, as escolas, os professores e as famílias, começando pelo que a rede usa todo dia: vagas, chamada, notas e recados. O visual é de caderno: lousa, papel e marca-texto.",
+      en: "One system for the education department, schools, teachers and families, starting with what the network uses every day: places, attendance, grades and notices. The look is a notebook: blackboard, paper and highlighter.",
     },
     feats: [
       {
@@ -542,7 +542,7 @@ export const projects: Project[] = [
       "Docker",
     ],
     stats: [
-      { value: "977", label: { pt: "requisitos no edital", en: "requirements in the tender" } },
+      { value: "1", label: { pt: "dia do zero ao ar", en: "day from zero to live" } },
       { value: "5", label: { pt: "perfis de acesso", en: "access profiles" } },
       { value: "78", label: { pt: "testes automatizados", en: "automated tests" } },
     ],
@@ -620,12 +620,12 @@ export const projects: Project[] = [
       en: "Portfolio project, live as a demo",
     },
     headline: {
-      pt: "O WhatsApp oficial de uma secretaria de saúde, a partir de um edital real",
-      en: "A health department's official WhatsApp, built from a real tender",
+      pt: "O WhatsApp oficial de uma secretaria de saúde, do zero ao ar em dois dias",
+      en: "A health department's official WhatsApp, from zero to live in two days",
     },
     summary: {
-      pt: "Construído a partir do termo de referência de um pregão de prefeitura para atendimento da Saúde pelo WhatsApp oficial com IA, item por item da prova de conceito. O cidadão conversa pelo WhatsApp que já usa; a equipe atende num painel de vidro sobre esmalte verde e roxo. Na demonstração o número é simulado: a integração com a API oficial da Meta está pronta e falta a aprovação do app.",
-      en: "Built from the terms of reference of a city tender for a health department's official WhatsApp with AI, item by item of the proof of concept. Citizens chat on the WhatsApp they already use; the team works in a glass panel over green and purple enamel. In the demo the number is simulated: the integration with Meta's official API is ready and the app approval is pending.",
+      pt: "Atendimento da Saúde pelo WhatsApp oficial, com robô e fila por setor. O cidadão conversa pelo WhatsApp que já usa; a equipe atende num painel de vidro sobre esmalte verde e roxo. Na demonstração o número é simulado: a integração com a API oficial da Meta está pronta e falta a aprovação do app.",
+      en: "Health department service over the official WhatsApp, with a bot and a queue per department. Citizens chat on the WhatsApp they already use; the team works in a glass panel over green and purple enamel. In the demo the number is simulated: the integration with Meta's official API is ready and the app approval is pending.",
     },
     feats: [
       {
@@ -656,8 +656,8 @@ export const projects: Project[] = [
       "Docker",
     ],
     stats: [
-      { value: "121", label: { pt: "itens da prova de conceito", en: "proof of concept items" } },
-      { value: "2", label: { pt: "dias do edital ao ar", en: "days from tender to live" } },
+      { value: "2", label: { pt: "dias do zero ao ar", en: "days from zero to live" } },
+      { value: "35", label: { pt: "módulos na API", en: "API modules" } },
       { value: "414", label: { pt: "testes automatizados", en: "automated tests" } },
     ],
     shots: [
@@ -909,8 +909,8 @@ export const projects: Project[] = [
         en: "Two 6 s video slides: the 3D pencil spinning in chalk dust on the cover and the timetable building itself on slide 5.",
       },
       {
-        pt: "Os fatos ficam anotados junto do post: o edital tem 977 requisitos, o sistema cobre uma parte e nenhum slide diz o contrário.",
-        en: "The facts are written down next to the post: the tender has 977 requirements, the system covers part of it and no slide says otherwise.",
+        pt: "Os fatos ficam anotados junto do post: cada número tem a fonte ao lado e nenhum slide promete o que o sistema não faz.",
+        en: "The facts are written down next to the post: every number has its source beside it and no slide promises what the system does not do.",
       },
       {
         pt: "Sai com legenda e a palavra-chave ESCOLA para o direct, que responde com o link da demonstração.",
@@ -934,8 +934,8 @@ export const projects: Project[] = [
       },
       shot(
         "marketing/educaralho/02.webp",
-        "Slide 2: a base foi um edital real de prefeitura com 977 requisitos, com dois itens do termo de referência marcados.",
-        "Slide 2: the base was a real city tender with 977 requirements, with two items of the terms of reference ticked.",
+        "Slide 2: 1 dev com IA, começando pelo que a escola usa todo dia, com dois itens da lista marcados.",
+        "Slide 2: 1 dev with AI, starting with what the school uses every day, with two items of the list ticked.",
       ),
       shot(
         "marketing/educaralho/03.webp",
@@ -984,8 +984,8 @@ export const projects: Project[] = [
       en: "Social content made with Claude Code",
     },
     headline: {
-      pt: "Do edital ao ar em dois dias, contado em oito slides",
-      en: "From tender to live in two days, told in eight slides",
+      pt: "Do zero ao ar em dois dias, contado em oito slides",
+      en: "From zero to live in two days, told in eight slides",
     },
     summary: {
       pt: 'Post de lançamento do Cidadão+, no mesmo padrão de carrossel das outras marcas e no tema claro do app: vidro sobre esmalte verde e roxo, com o "+" e o balão de conversa em 3D. Conta de onde o sistema veio e o que ele já faz, com telas e conversas reais da demonstração.',
@@ -1001,8 +1001,8 @@ export const projects: Project[] = [
         en: 'Two 6 s video slides: the enamel "+" and chat bubble turning on the cover and the bot conversation happening on slide 5.',
       },
       {
-        pt: "Os fatos ficam anotados junto do post: os itens citados são do edital, o número de WhatsApp da demonstração é simulado e a legenda diz isso.",
-        en: "The facts are written down next to the post: the quoted items come from the tender, the demo's WhatsApp number is simulated and the caption says so.",
+        pt: "Os fatos ficam anotados junto do post: o número de WhatsApp da demonstração é simulado e a legenda diz isso.",
+        en: "The facts are written down next to the post: the demo's WhatsApp number is simulated and the caption says so.",
       },
       {
         pt: "Sai com legenda e a palavra-chave SAÚDE para o direct, que responde com o link da demonstração.",
@@ -1019,15 +1019,15 @@ export const projects: Project[] = [
       {
         ...shot(
           "marketing/cidadao/01.webp",
-          'Capa: o WhatsApp oficial da Saúde do edital ao ar em 2 dias, com o "+" e o balão de conversa em esmalte.',
-          'Cover: the health department\'s official WhatsApp from tender to live in 2 days, with the enamel "+" and chat bubble.',
+          'Capa: o WhatsApp oficial da Saúde do zero ao ar em 2 dias, com o "+" e o balão de conversa em esmalte.',
+          'Cover: the health department\'s official WhatsApp from zero to live in 2 days, with the enamel "+" and chat bubble.',
         ),
         video: "/media/marketing/cidadao/01.mp4",
       },
       shot(
         "marketing/cidadao/02.webp",
-        "Slide 2: a base foi um edital real de prefeitura com 121 itens de prova, com dois itens do termo de referência marcados.",
-        "Slide 2: the base was a real city tender with 121 proof items, with two items of the terms of reference ticked.",
+        "Slide 2: 1 dev com IA, começando pelo que a equipe usa todo dia, com dois itens da lista marcados.",
+        "Slide 2: 1 dev with AI, starting with what the team uses every day, with two items of the list ticked.",
       ),
       shot(
         "marketing/cidadao/03.webp",
