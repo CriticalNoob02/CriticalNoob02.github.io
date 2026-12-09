@@ -709,6 +709,110 @@ export const projects: Project[] = [
     },
   },
   {
+    id: "his",
+    group: "work",
+    name: "HIS Hospitalar",
+    logo: { src: "/media/logos/his.svg", sub: "SISTEMA HOSPITALAR" },
+    layout: "wide",
+    role: {
+      pt: "Projeto de portfólio, no ar em demonstração",
+      en: "Portfolio project, live as a demo",
+    },
+    headline: {
+      pt: "Um hospital inteiro no navegador, do guichê à alta",
+      en: "A whole hospital in the browser, from front desk to discharge",
+    },
+    summary: {
+      pt: "Sistema hospitalar para hospitais públicos: recepção, classificação de risco, prontuário, farmácia, laboratório, painel de chamada e faturamento SUS sobre o mesmo cadastro do paciente. Visual de monitor, com vidro sobre uma cena escura e um único ciano para ação, e quatro jeitos de navegar à escolha de quem usa.",
+      en: "A hospital system for public hospitals: front desk, risk triage, medical records, pharmacy, lab, call screen and SUS billing on one patient record. A monitor look, with glass over a dark scene and a single cyan for actions, and four navigation styles each user can pick.",
+    },
+    feats: [
+      {
+        pt: "Pronto-socorro de ponta a ponta: cadastro único com alerta de duplicata, classificação de risco em cinco cores com tempo-alvo e a TV da sala de espera chamando por voz, em tempo real.",
+        en: "Emergency room end to end: a single patient record with duplicate warnings, five-colour risk triage with target times and the waiting-room TV calling patients by voice, in real time.",
+      },
+      {
+        pt: "Prontuário em linha do tempo com evolução SOAP, prescrição que a enfermagem checa no horário, mapa do corpo para marcar lesões e documentos em PDF. Cada abertura fica registrada.",
+        en: "Medical record as a timeline with SOAP notes, prescriptions the nurses tick off on schedule, a body map to mark injuries and PDF documents. Every time a record is opened, it is logged.",
+      },
+      {
+        pt: "Farmácia por lote e validade: dispensação direto da prescrição pelo lote que vence primeiro, requisições entre setores, inventário e curva ABC.",
+        en: "Pharmacy by batch and expiry date: dispensing straight from the prescription using the batch that expires first, requests between wards, stock counts and ABC analysis.",
+      },
+      {
+        pt: "Faturamento SUS que se monta sozinho: a produção do mês vira BPA-C e BPA-I pela tabela SIGTAP, com críticas de CNS, CBO, CID, sexo e idade antes de gerar o arquivo.",
+        en: "SUS billing that builds itself: the month's procedures become BPA-C and BPA-I records using the SIGTAP table, checked for CNS, CBO, ICD, sex and age before the file is generated.",
+      },
+    ],
+    stack: [
+      "Next.js 16",
+      "React 19",
+      "Tailwind 4",
+      "Express 5",
+      "Prisma 6",
+      "PostgreSQL",
+      "SSE",
+      "Docker",
+    ],
+    stats: [
+      { value: "2", label: { pt: "dias do zero ao ar", en: "days from zero to live" } },
+      { value: "9", label: { pt: "módulos do hospital", en: "hospital modules" } },
+      { value: "343", label: { pt: "testes automatizados", en: "automated tests" } },
+    ],
+    shots: [
+      shot(
+        "his/plantao.webp",
+        "Visão do plantão: quem espera o médico além do tempo-alvo, a fila do pronto-socorro por cor de risco, o que está atrasado em cada setor e a ocupação dos leitos. Hospital e pacientes inventados.",
+        "Shift overview: who has waited for the doctor beyond the target time, the emergency queue by risk colour, what is late in each department and bed occupancy. Made-up hospital and patients.",
+      ),
+      shot(
+        "his/prontuario.webp",
+        "Prontuário de um paciente internado: últimos sinais, diagnóstico, a prescrição valendo com a dose atrasada, o mapa do corpo e a evolução SOAP ao lado. Dados inventados.",
+        "An inpatient's medical record: latest vitals, diagnosis, the active prescription with a late dose, the body map and the SOAP note alongside. Made-up data.",
+      ),
+      shot(
+        "his/tv.webp",
+        "TV do pronto-socorro: o nome chamado em letra grande com o destino, as chamadas anteriores e o relógio. Abre sem login e atualiza sozinha. Pacientes inventados.",
+        "Emergency room TV: the called name in large type with the destination, the previous calls and the clock. It opens without a login and updates itself. Made-up patients.",
+      ),
+    ],
+    phone: shot(
+      "his/celular-resultados.webp",
+      "Resultado de exame no celular do paciente, aberto com o protocolo e a data de nascimento, com o laudo em PDF. Dados inventados.",
+      "Lab results on the patient's phone, opened with the protocol number and date of birth, with the report as a PDF. Made-up data.",
+    ),
+    links: [
+      {
+        label: { pt: "his.forjahub.online", en: "his.forjahub.online" },
+        href: "https://his.forjahub.online",
+      },
+    ],
+    demo: {
+      href: "https://his.forjahub.online",
+      note: {
+        pt: "Hospital regional fictício com o plantão em andamento: na página inicial, cada perfil entra com um clique. Os dados voltam ao original toda madrugada.",
+        en: "A fictional regional hospital in the middle of a shift: on the home page, each profile signs in with one click. The data resets every night.",
+      },
+      logins: [
+        {
+          label: { pt: "Direção do hospital", en: "Hospital management" },
+          email: "gestora.demo@his.forjahub.online",
+          password: "His-demo-2026",
+        },
+        {
+          label: { pt: "Médico", en: "Doctor" },
+          email: "medico.demo@his.forjahub.online",
+          password: "His-demo-2026",
+        },
+        {
+          label: { pt: "Enfermagem", en: "Nursing" },
+          email: "enfermagem.demo@his.forjahub.online",
+          password: "His-demo-2026",
+        },
+      ],
+    },
+  },
+  {
     id: "carrossel",
     name: "Forja Hub",
     group: "marketing",

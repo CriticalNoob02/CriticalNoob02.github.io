@@ -27,6 +27,7 @@ export type ThemeId =
   | "habitta"
   | "educaralho"
   | "cidadao"
+  | "his"
   | "idle"
   | "gg77"
   | "tribos"

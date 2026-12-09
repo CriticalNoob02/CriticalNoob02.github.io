@@ -1665,6 +1665,37 @@ button.shot:hover {
   color: #04603c;
 }
 
+/* HIS Hospitalar "monitor": near-black scene, a faint cyan grid, cyan and violet light */
+[data-theme="his"] {
+  --p-bg: #050a10;
+  --p-surface: rgb(12 22 32 / 0.72);
+  --p-line: rgb(126 232 255 / 0.14);
+  --p-text: #e8f4f8;
+  --p-muted: #9bb0bd;
+  --p-accent: #22d3ee;
+  --p-accent-ink: #04141a;
+  --p-display: "Geist Variable", sans-serif;
+  --p-display-weight: 650;
+  --p-body: "Geist Variable", sans-serif;
+  --p-headline-tracking: -0.035em;
+  --p-shadow: 0.6;
+  background-image:
+    radial-gradient(ellipse 50% 45% at 88% 4%, rgb(34 211 238 / 0.18), transparent 70%),
+    radial-gradient(ellipse 45% 50% at 4% 96%, rgb(139 92 246 / 0.16), transparent 70%),
+    linear-gradient(rgb(126 232 255 / 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(126 232 255 / 0.05) 1px, transparent 1px);
+  background-size:
+    100% 100%,
+    100% 100%,
+    40px 40px,
+    40px 40px;
+}
+
+[data-theme="his"] .project-stats dd {
+  color: #22d3ee;
+  font-variant-numeric: tabular-nums;
+}
+
 /* Cidadão+ on Instagram: the same scene, a touch more enamel */
 [data-theme="cidadaosocial"] {
   --p-bg: #dfe5f0;
